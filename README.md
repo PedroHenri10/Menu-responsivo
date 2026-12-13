@@ -32,5 +32,5 @@ Este repositório contém o código HTML, CSS e JavaScript para um menu responsi
 - **style.css:**  O arquivo CSS responsável por estilizar o menu, incluindo design responsivo e animações.
 - **script.js:**  O arquivo JavaScript que controla a funcionalidade ddo menu responsivo.
 
-**Observações:
+**Observações:**
 - As imagens utilizadas no projeto foram geradas por IA.
